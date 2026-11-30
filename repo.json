@@ -1,0 +1,9 @@
+{
+  "name": "Storm Select",
+  "description": "39 extensiones de Storm-ext, solo las elegidas.",
+  "iconUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/master/assets/repoIcon.jpg",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Arnaldoz3/xiomara/main/plugins.json"
+  ]
+}
